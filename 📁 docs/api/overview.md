@@ -1,4 +1,3 @@
 # API Overview (📁 docs/api/overview.md)
 
-- RESTful API with authentication via API keys or OAuth.
-- Supports standard CRUD operations and advanced PoG features.
+No API exists yet. The [architecture proposal](../architecture.md) considers GraphQL and RESTful APIs for external applications.

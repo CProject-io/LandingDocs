@@ -1,5 +1,7 @@
 # C-Project Governance Document
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 ## 1. Introduction
 
 C-Project is an innovative blockchain designed to incentivize renewable energy generation through a novel Proof of Generation (PoG) consensus mechanism. This document outlines the governance model of the network, detailing the token distribution and voting rights for various node types, ensuring equitable and transparent participation by all stakeholders.

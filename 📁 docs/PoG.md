@@ -1,5 +1,7 @@
 # Consensus Mechanism: Proof-of-Generation (PoG)
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 ## What is Proof-of-Generation?
 
 Proof-of-Generation (PoG) is the innovative consensus mechanism that powers the C-Project ecosystem. Unlike traditional models like Proof-of-Work (PoW) or Proof-of-Stake (PoS), the security and validation of the C-Project network are not based on massive energy consumption or capital accumulation.
@@ -12,8 +14,10 @@ PoG operates on C-Project's network of autonomous physical nodes. Each node is e
 
 1.  **Generation and Measurement:** The node generates renewable energy. Integrated sensors and monitoring systems continuously measure the amount of energy produced and consumed.
 2.  **Reporting to the Network:** Periodically, the node submits a report of its net energy generation to the blockchain. This report is its "proof of generation."
-3.  **Multi-Layer Validation:** To ensure the veracity of reports and prevent fraud, C-Project uses a robust validation system. This may include corroborating data with external weather oracles, cross-validation between nearby nodes, and, in future phases, using data from integrated weather stations on the nodes themselves.
+3.  **Multi-Layer Validation:** To make false reports harder, C-Project proposes a validation system. This may include corroborating data with external weather oracles, cross-validation between nearby nodes, and, in future phases, using data from integrated weather stations on the nodes themselves.
 4.  **Validator Selection and Rewards:** Nodes that demonstrate consistent and verifiable energy generation become eligible to propose and validate blocks. Network rewards (in C-Project's native token) are distributed based on this energy contribution, directly incentivizing investment in clean energy infrastructure.
+
+> **Open problem.** A node operator physically controls the sensor and what is connected to it. For example, they could feed it from the grid and stay within the range the weather model expects. Signed readings and weather comparison reduce implausible reports, but do not prove that the energy is renewable. Solving this, or limiting what can be gained by cheating, is a core research question for PoG.
 
 ## Why is PoG Important?
 

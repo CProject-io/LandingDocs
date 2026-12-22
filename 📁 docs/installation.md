@@ -1,12 +1,9 @@
 # Installation Guide (📁 docs/installation.md)
 
-```bash
-# Clone the repository
-git clone https://github.com/C-Project/cproject-nodo.git
+**There is nothing to install yet.** The node software is in the design stage; see the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
-# Navigate to the project directory
-cd cproject-nodo
+To follow or join the design work:
 
-# Run the setup script
-bash scripts/setup.sh
-```
+- [Node hardware and software documentation](https://github.com/CProject-io/nodo)
+- [Network documentation](https://github.com/CProject-io/network)
+- [How to contribute](https://github.com/CProject-io/LandingDocs/blob/main/CONTRIBUTING.md)
