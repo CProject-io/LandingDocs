@@ -13,7 +13,7 @@ C-Project is an open-source initiative to create a decentralized network of phys
 
 Together they are intended to form a self-sustaining network for a defined set of protocols, mainly economic and communication ones. The link between the physical and economic parts is the service each node provides: nodes would be paid for storage, computation and guaranteed bandwidth that the network can verify.
 
-* **Generation checks (under research):** [Proof of Generation (PoG)](📁 docs/PoG.html) is the proposed way to recognize nodes that run on their own renewable energy. It is not the consensus mechanism and gives no votes, because our simulations and cost estimates show that generation reports can be faked cheaply.
+* **Generation checks (under research):** [Proof of Generation (PoG)](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md) is the proposed way to recognize nodes that run on their own renewable energy. It is not the consensus mechanism and gives no votes, because our simulations and cost estimates show that generation reports can be faked cheaply.
 
 ## 📊 Current Status
 
@@ -42,57 +42,59 @@ The LandingDocs repository serves multiple key purposes:
 
 ## 📂 Repository Structure & 📄 Landing Docs
 
-- [README (here)](README.html)
-- [Contributing Guidelines](CONTRIBUTING.html)
-- [Code of Conduct](CODE_OF_CONDUCT.html)
-- [Security Policy](SECURITY.html)
-- [Troubleshooting](TROUBLESHOOTING.html)
+- [README (here)](https://github.com/CProject-io/LandingDocs/blob/main/README.md)
+- [Contributing Guidelines](https://github.com/CProject-io/LandingDocs/blob/main/CONTRIBUTING.md)
+- [Code of Conduct](https://github.com/CProject-io/LandingDocs/blob/main/CODE_OF_CONDUCT.md)
+- [Security Policy](https://github.com/CProject-io/LandingDocs/blob/main/SECURITY.md)
+- [Troubleshooting](https://github.com/CProject-io/LandingDocs/blob/main/TROUBLESHOOTING.md)
 
 ## 📁 Docs (`/docs`)
 
-- [System Architecture](📁 docs/architecture.html)
-- [Node OS & Parallel Network](📁 docs/os-and-parallel-network.html)
-- [How It Works (diagrams)](📁 docs/how-it-works.html)
-- [Proof of Generation](📁 docs/PoG.html)
-- [Installation Guide](📁 docs/installation.html)
-- [Usage Guide](📁 docs/usage.html)
-- [Governance](📁 docs/governance.html)
-- [Roadmap](📁 docs/roadmap.html)
+- [System Architecture](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/architecture.md)
+- [Node OS & Parallel Network](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/os-and-parallel-network.md)
+- [How It Works (diagrams)](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/how-it-works.md)
+- [Proof of Generation](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md)
+- [Installation Guide](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/installation.md)
+- [Usage Guide](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/usage.md)
+- [Governance](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/governance.md)
+- [Roadmap](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/roadmap.md)
 
 ### 📄 API Docs (`/docs/api`)
 
-- [Overview](📁 docs/api/overview.html)
-- [Endpoints](📁 docs/api/endpoints.html)
-- [Authentication](📁 docs/api/authentication.html)
+- [Overview](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/api/overview.md)
+- [Endpoints](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/api/endpoints.md)
+- [Authentication](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/api/authentication.md)
 
 ## 📁 Wikis (`/wikis`)
 
-- [Project History](📁 wikis/history.html)
-- [Philosophy](📁 wikis/philosophy.html)
-- [Best Practices](📁 wikis/best-practices.html)
+- [Project History](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20wikis/history.md)
+- [Philosophy](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20wikis/philosophy.md)
+- [Best Practices](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20wikis/best-practices.md)
 
 ## 📁 Policies (`/policies`)
 
-- [Repository Management](📁 policies/repository-management.html)
-- [Code Review Process](📁 policies/code-review.html)
-- [Security Policy](📁 policies/security-policy.html)
+- [Repository Management](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20policies/repository-management.md)
+- [Code Review Process](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20policies/code-review.md)
+- [Security Policy](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20policies/security-policy.md)
 
 ## 📁 Assets (`/assets`)
 
-- [Logos](📁 assets/logos/index.html)
-- [Diagrams](📁 assets/diagrams/index.html)
+- [Logos](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20assets/logos/index.md)
+- [Diagrams](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20assets/diagrams/index.md)
 
 ## 📁 Templates (`/templates`)
 
-- [Issue Template](📁 templates/issue_template.html)
-- [Pull Request Template](📁 templates/pull_request_template.html)
+- [Issue Template](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20templates/issue_template.md)
+- [Pull Request Template](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20templates/pull_request_template.md)
 
 ## 📁 Scripts (`/scripts`)
 
-- [Scripts](📁 scripts/index.html)
+- [Scripts](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20scripts/index.md)
 
 
 ## 🤝 Get Involved!
+**Start with the [open tasks](https://github.com/CProject-io/nodo/blob/main/CONTRIBUTING.md) and the [experiments](https://github.com/CProject-io/nodo/blob/main/experiments/README.md).** The simulations run on any computer.
+
 We invite developers, researchers, and enthusiasts to join us in building a more sustainable and decentralized future. Whether through code, documentation, or community engagement, your contribution is valuable to C-Project.
 
 🌐 **Visit our website:** [C-Project](https://cproject-io.github.io/landingpage/)  
