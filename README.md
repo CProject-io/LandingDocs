@@ -5,20 +5,27 @@
 Welcome to the official repository of C-Project. This repository is the cornerstone of C-Project's documentation and governance, housing all the necessary information, guidelines, and resources for contributors, developers, and community members.
 
 ## 🧬 What is C-Project?
-C-Project is an open-source research and development initiative exploring a decentralized digital infrastructure in which network connectivity, blockchain coordination and renewable energy generation are designed as interconnected components. Its central proposal is Proof of Generation (PoG), a consensus mechanism based on verifiable renewable energy generation.
+C-Project is an open-source initiative to create a decentralized network of physical nodes that sustains itself. The idea has three connected parts:
+
+1. **Physical nodes:** open hardware that anyone can build, powered by its own renewable generation.
+2. **A dedicated operating system:** each node runs the C-Project OS, which connects it to the network and makes it a node of C-Project's own blockchain.
+3. **An internal economy:** the blockchain creates the economy that sustains the project, supported by the physical infrastructure.
+
+Together they are intended to form a self-sustaining network for a defined set of protocols, mainly economic and communication ones. The link between the physical and economic parts is Proof of Generation (PoG), which depends on validating the electricity each node generates.
 
 * **Verifiable generation (under research):** PoG is designed to combine direct energy measurement with contextual and environmental data (see [Architecture](📁 docs/architecture.html)). Whether this can reliably stop an operator from reporting false generation is an open question.
 
 ## 📊 Current Status
 
-C-Project is in the **design and research stage**. There is no working node software, blockchain, network or token yet.
+C-Project is in the **design and research stage**. **Nothing has been built yet: there is no hardware and no software.** What exists is documentation. The current technical priority is how to validate electricity generation.
 
 | Component | Status |
 |---|---|
 | Network architecture | Design and research; protocols not yet selected |
 | Blockchain and PoG consensus | Design and research; no code published |
-| Node hardware | Guidelines and energy estimates; no published build |
-| Node OS | Concept |
+| Node hardware | Guidelines and energy estimates; nothing built |
+| Generation validators | Main research priority; nothing built |
+| Node OS | Concept; no code |
 | Token and governance | Proposal; no token has been issued |
 | Integration of components | Not started |
 
