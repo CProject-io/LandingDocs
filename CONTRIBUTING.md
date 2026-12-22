@@ -8,6 +8,8 @@ This document outlines the ways developers, engineers, scientists, economists, a
 
 ## 2. Collaboration Opportunities
 
+**Looking for something concrete?** See the [open tasks in the nodo repository](https://github.com/CProject-io/nodo/blob/main/CONTRIBUTING.md). The list below covers the wider areas we want to explore.
+
 ### 2.1. Software Development
 
 - **Code Contributions:** Help build the first Substrate-based node client and the custom modules (pallets) for service verification, energy records (PoG), reward distribution, and governance.
