@@ -50,8 +50,8 @@ jobs:
 
       - name: Commit changes
         run: |
-          git config user.name "Agustion"
-          git config user.email "agustin@arbol.uy"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scripts/index.md assets/diagrams/index.md assets/logos/index.md
           git commit -m "Update auto-generated indexes"
           git push
