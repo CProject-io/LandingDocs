@@ -17,22 +17,24 @@ flowchart TD
 
     subgraph OS["NODE OS — custom Linux image"]
         MESH["Mesh daemon<br/>CJDNS / BATMAN"]
-        CHAIN["PoG client<br/>own chain"]
+        CHAIN["Chain client<br/>own blockchain"]
         AUDIT["Energy auditor → oracle<br/>weather + specs"]
         AUDIT -->|E_estimated| CHAIN
     end
 
-    CHAIN --> POG["PoG validation<br/>3 layers"]
+    CHAIN --> SERVICES["Verifiable services<br/>storage, compute, guaranteed bandwidth"]
+    SERVICES --> REWARD["Main reward"]
+    CHAIN --> POG["PoG checks<br/>is the generation plausible?"]
     MESH --> MESHOUT["Parallel mesh network<br/>other C-Project nodes"]
-    POG --> REWARD["Tokens + governance vote"]
+    POG --> EXTRA["Generation record<br/>small capped extra, no votes"]
     MESHOUT --> INTEROP["Interoperates with other<br/>blockchains via tunnel"]
 ```
 
-PoG validation (the only gate between "energy generated" and "reward paid", see [`PoG.md`](PoG.md)) works in three steps:
+Nodes would be paid mainly for services the network can verify. [Proof of Generation](PoG.md) only records whether the reported energy is plausible. Its basic checks work in three steps:
 
 1. **Direct measurement** — the sensor measures the energy generated and cryptographically signs the reading.
 2. **Contextual estimation** — the auditor combines the generator's GPS location and technical specs with weather data from an oracle to calculate how much energy it *should* have produced.
-3. **Reconciliation** — if the measured and estimated values match within a tolerance band, the report is valid and paid out based on the measured value; otherwise it's flagged as suspicious and earns no reward.
+3. **Reconciliation** — if the measured and estimated values match within a tolerance band, the report is recorded as plausible; otherwise it is marked for review. A plausible record does not prove that the energy is renewable.
 
 ## 2. Where another blockchain's traffic travels
 

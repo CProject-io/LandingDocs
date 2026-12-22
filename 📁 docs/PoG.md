@@ -1,28 +1,58 @@
-# Consensus Mechanism: Proof-of-Generation (PoG)
+# Proof of Generation (PoG)
 
 > **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
-## What is Proof-of-Generation?
+> **Design change, December 2026.** PoG was first proposed as the network's consensus mechanism, with rewards and votes proportional to generated energy. That is no longer the proposal. The reasons are explained [below](#why-the-design-changed).
 
-Proof-of-Generation (PoG) is the innovative consensus mechanism that powers the C-Project ecosystem. Unlike traditional models like Proof-of-Work (PoW) or Proof-of-Stake (PoS), the security and validation of the C-Project network are not based on massive energy consumption or capital accumulation.
+## What is Proof of Generation?
 
-Instead, PoG is founded on the **verifiable generation of energy from renewable sources**. It's a paradigm shift: from a consensus that *costs* energy to one that is *born* from it.
+Proof of Generation is C-Project's proposed way to **recognize nodes that run on their own renewable energy**. It is a set of measurements and checks that make false generation reports harder.
 
-## How Does It Work?
+| PoG is | PoG is not |
+|---|---|
+| A record of the energy a node reports, and how plausible it is | A consensus mechanism |
+| A possible small, capped extra for nodes with plausible generation | The main source of rewards |
+| A research area with public experiments | A guarantee that the energy is renewable |
 
-PoG operates on C-Project's network of autonomous physical nodes. Each node is equipped with its own renewable energy generation (solar panels, wind turbines) and storage system. The process can be summarized in the following steps:
+## How the Economy Would Work
 
-1.  **Generation and Measurement:** The node generates renewable energy. Integrated sensors and monitoring systems continuously measure the amount of energy produced and consumed.
-2.  **Reporting to the Network:** Periodically, the node submits a report of its net energy generation to the blockchain. This report is its "proof of generation."
-3.  **Multi-Layer Validation:** To make false reports harder, C-Project proposes a validation system. This may include corroborating data with external weather oracles, cross-validation between nearby nodes, and, in future phases, using data from integrated weather stations on the nodes themselves.
-4.  **Validator Selection and Rewards:** Nodes that demonstrate consistent and verifiable energy generation become eligible to propose and validate blocks. Network rewards (in C-Project's native token) are distributed based on this energy contribution, directly incentivizing investment in clean energy infrastructure.
+1. **Nodes are paid for services the network can verify:** storage, computation and guaranteed bandwidth. Basic transport across the mesh stays free (see [Node OS and the Parallel Network](os-and-parallel-network.md)).
+2. **Generation can add a small extra, with a cap per node.** The cap starts at zero. It can only rise once there is a meter that is hard to copy or tamper with.
+3. **Generation gives no votes and no right to validate blocks.** Block security relies on an established consensus mechanism, still to be selected (see [Architecture](architecture.md)).
 
-> **Open problem.** A node operator physically controls the sensor and what is connected to it. For example, they could feed it from the grid and stay within the range the weather model expects. Signed readings and weather comparison reduce implausible reports, but do not prove that the energy is renewable. Solving this, or limiting what can be gained by cheating, is a core research question for PoG.
+Each paid service needs its own proof, because services can be faked too. Those proofs have not been designed yet. Who would pay for these services, and how much, is also an open question.
 
-## Why is PoG Important?
+## How the Checks Would Work
 
-* **True Sustainability:** PoG is not just "carbon neutral"; it is "carbon negative" in spirit. It actively incentivizes the expansion of renewable energy generation capacity on a global scale.
-* **Intrinsic Value:** By linking reward creation and network security to the real cost and physical effort of producing energy, the C-Project token gains a tangible and intrinsic backing, moving beyond pure speculation.
-* **Security and Decentralization:** By eliminating the need for centralized mining farms or large capital for staking, PoG fosters a more geographically distributed and accessible network of validators, increasing resilience and censorship resistance.
+1. **Measurement:** sensors in the node measure the energy it produces and consumes.
+2. **Electrical behavior:** the meter sweeps the source's current-voltage curve and checks whether it behaves like a solar panel.
+3. **Comparison with real light:** changes in the panel's current are compared with an independent reference nearby, ideally one the operator does not control.
+4. **Context:** reports are compared with the generator's specifications and weather data.
+5. **Physical inspection:** in a pilot, project members know the participants and visit the nodes.
 
-PoG is more than a consensus algorithm; it's the engine of a circular, sustainable, and autonomous economy that powers the entire C-Project ecosystem.
+A failed check means "needs review", not proof of fraud. In simulation, the curve check flagged about 5% of honest panels.
+
+## Why the Design Changed
+
+An operator controls the sensor and whatever is connected to it. Our own work, so far only simulations and cost estimates, points to these limits:
+
+- **A cheap imitation passes the curve check.** A current source with a string of diodes behaves almost like a panel ([experiment 1](https://github.com/CProject-io/nodo/tree/main/experiments/validador-curva-iv)).
+- **Copying the local light passes the second check.** That check also needs a reference within about 50 to 200 meters ([experiment 2](https://github.com/CProject-io/nodo/blob/main/experiments/validador-curva-iv/SEGUNDA_SENAL.md)).
+- **A fake node costs less than a new honest one.** It does not need a panel, a battery or a computer. Paying per reported kWh cannot fund new honest nodes and deter fakes at the same time ([cost model](https://github.com/CProject-io/nodo/tree/main/experiments/economia-nodo-falso)).
+- **If identity is only a software key, one computer can invent thousands of nodes.** If generation gave votes, that could be enough to control the network.
+
+A node that provides a real service on grid power does not meet the project's environmental goal, but it does not break the network's economy. A node paid only for reported energy could.
+
+## What Has Not Changed
+
+- Nodes are physical, open source and designed to run on their own renewable energy.
+- Each node runs the C-Project OS and is a node of C-Project's own blockchain.
+- The physical infrastructure supports the internal economy, now through the services it provides.
+- Validating generation remains an important line of research.
+
+## Next Steps
+
+- Build the first curve tracer and compare the simulations with a real panel.
+- Define which services the network can verify, and how.
+- Find out who would pay for them.
+- Run a small pilot with known participants and no rewards of monetary value.

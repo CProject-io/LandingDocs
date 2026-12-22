@@ -11,7 +11,7 @@ This document fills a gap between C-Project's stated vision and its existing tec
 1. **The C-Project Node OS** — a purpose-built Linux distribution, not a generic Raspberry Pi OS with software installed on top, that turns a piece of hardware into a C-Project node the moment it boots.
 2. **The Parallel Network** — what "Layer 0" and "free access" actually mean in practice, and how a node belonging to *any* existing blockchain can route its peer-to-peer traffic through C-Project instead of through the public Internet.
 
-Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [project landing page](https://cproject-io.github.io/landingpage/project.html): a node should be a single self-contained unit where generating its own electricity is literally what gives it the right to exist on the network.
+Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [project landing page](https://cproject-io.github.io/landingpage/project.html): a node should be a single self-contained unit that is designed to run on its own electricity and is paid for the services it provides.
 
 ## 2. The C-Project Node OS
 
@@ -22,7 +22,7 @@ Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [p
 Instead, a node should run **one purpose-built image** that already contains and pre-wires every service the node needs:
 
 - the mesh-networking daemon that joins the Parallel Network (Section 3),
-- the blockchain client that runs PoG consensus and talks to the other pallets described in `architecture.md`,
+- the blockchain client that takes part in the network's consensus and talks to the pallets described in `architecture.md`,
 - the energy-auditor service that reads the sensor module and feeds `pallet-energy-oracle`,
 - key management and the node's cryptographic identity.
 

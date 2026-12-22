@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-C-Project is an open-source research and development initiative exploring a self-sustaining digital infrastructure based on renewable energy, a peer-to-peer network and a Proof of Generation (PoG) consensus mechanism. It is in the design and research stage: see the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+C-Project is an open-source research and development initiative exploring a self-sustaining digital infrastructure based on renewable energy, a peer-to-peer network and an internal economy based on services the network can verify. It is in the design and research stage: see the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
 This document outlines the ways developers, engineers, scientists, economists, and enthusiasts can collaborate. To get started, introduce yourself in [GitHub Discussions](https://github.com/orgs/CProject-io/discussions) and tell us which area interests you.
 
@@ -10,7 +10,7 @@ This document outlines the ways developers, engineers, scientists, economists, a
 
 ### 2.1. Software Development
 
-- **Code Contributions:** Help build the first Substrate-based node client and the custom modules (pallets) for the PoG mechanism, energy auditing, reward distribution, and governance.
+- **Code Contributions:** Help build the first Substrate-based node client and the custom modules (pallets) for service verification, energy records (PoG), reward distribution, and governance.
 - **dApp Development:** Explore which decentralized applications (dApps) the future blockchain should support.
 - **Tooling and Integration:** Develop APIs, SDKs, and middleware to facilitate integration with the C-Project ecosystem.
 
