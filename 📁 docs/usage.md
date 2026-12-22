@@ -1,5 +1,3 @@
 # Usage (📁 docs/usage.md)
 
-- Follow the API documentation under `docs/api/` to integrate with the C-Project platform.
-- Use provided SDKs and libraries for ease of integration.
-
+There is no usable software, API or SDK yet. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).

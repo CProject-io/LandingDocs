@@ -1,5 +1,7 @@
 # Hybrid Token Valuation Model for C-Project
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 ## 1. Introduction
 
 C-Project aims to build a fully self-sustaining blockchain infrastructure through an innovative consensus mechanism based on renewable energy generation, known as Proof of Generation (PoG). To accurately reflect the value of the issued token, we propose a hybrid model that combines two essential components:

@@ -1,5 +1,7 @@
 # C-Project Node OS and the Parallel Network Layer
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 > See [How It Works](how-it-works.md) for a diagram of the mechanisms described below, including an interactive version.
 
 ## 1. Introduction
@@ -9,7 +11,7 @@ This document fills a gap between C-Project's stated vision and its existing tec
 1. **The C-Project Node OS** — a purpose-built Linux distribution, not a generic Raspberry Pi OS with software installed on top, that turns a piece of hardware into a C-Project node the moment it boots.
 2. **The Parallel Network** — what "Layer 0" and "free access" actually mean in practice, and how a node belonging to *any* existing blockchain can route its peer-to-peer traffic through C-Project instead of through the public Internet.
 
-Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [project landing page](https://cproject.io/project.html): a node should be a single self-contained unit where generating its own electricity is literally what gives it the right to exist on the network.
+Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [project landing page](https://cproject-io.github.io/landingpage/project.html): a node should be a single self-contained unit where generating its own electricity is literally what gives it the right to exist on the network.
 
 ## 2. The C-Project Node OS
 

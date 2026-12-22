@@ -1,10 +1,7 @@
 # Troubleshooting (📜 TROUBLESHOOTING.md)
 
-## Common Issues
-- **Setup Errors**: Run `setup.sh` from the `scripts` directory.
-- **Deployment Issues**: Verify server configurations using `deploy.sh`.
+There is no installable C-Project software yet, so there are no known setup issues. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
-## FAQ
-- Check the documentation under `docs/` for more guidance.
-- 
-[← Back to Landing Page](https://cproject.io)
+For questions about the documentation, use [GitHub Discussions](https://github.com/orgs/CProject-io/discussions).
+
+[← Back to Landing Page](https://cproject-io.github.io/landingpage/)

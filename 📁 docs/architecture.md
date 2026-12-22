@@ -1,5 +1,7 @@
 # C-Project: System Architecture
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 ## 1. Introduction
 C-Project aims to build a blockchain network that incentivizes renewable energy generation through a Proof-of-Generation (PoG) consensus mechanism. The project is designed to achieve a sustainable, decentralized, and energy-efficient network by combining a robust software architecture with a network of physically autonomous nodes.
 
@@ -8,7 +10,7 @@ C-Project aims to build a blockchain network that incentivizes renewable energy 
 The C-Project blockchain will be built as a fork of Substrate, a modular and extensible framework developed by Parity Technologies. Substrate allows for high flexibility in customizing the consensus layer, governance mechanisms, and runtime modules, aligning well with C-Project's unique PoG requirements.
 #### 2.1.1. PoG (Proof-of-Generation) Validation Mechanism
 
-The integrity of the Proof-of-Generation consensus is fundamental to C-Project. To ensure that the energy reported by nodes originates from verified renewable sources and corresponds to actual generation, we implement a robust multi-layer validation mechanism:
+The integrity of the Proof-of-Generation consensus is fundamental to C-Project. To ensure that the energy reported by nodes originates from verified renewable sources and corresponds to actual generation, we propose a multi-layer validation mechanism:
 
 1.  **Layer 1: Secure Direct Measurement (Hardware-Software)**
     * A sensor module, physically coupled to the generation equipment, measures the net energy produced (`E_measured`) at defined intervals.
@@ -28,7 +30,10 @@ The integrity of the Proof-of-Generation consensus is fundamental to C-Project. 
 4.  **On-Chain Transparency and Auditability:**
     * The node consolidates and reports key process information to the blockchain (timestamp, `E_measured`, `E_estimated`, environmental data source identifiers, `E_reported`, validation status). This ensures full transparency and allows for independent auditing of the PoG validation process.
 
-This multi-layer approach guarantees high fidelity and reliability in the reported energy, underpinning the rewards, security, and ecological value proposition of the C-Project network.
+This multi-layer approach aims to make reported energy reliable enough to underpin the network's rewards and security. That has not been demonstrated yet.
+
+> **Open problem.** A node operator physically controls the sensor and what is connected to it. For example, they could feed it from the grid and stay within the range the weather model expects. Signed readings and weather comparison reduce implausible reports, but do not prove that the energy is renewable. Solving this, or limiting what can be gained by cheating, is a core research question for PoG.
+
 - **Key Runtime Modules (Pallets)**
   - `pallet-consensus-pog`: Implements the PoG consensus logic.
   - `pallet-energy-oracle`: Manages the integration of off-chain energy data with the blockchain.

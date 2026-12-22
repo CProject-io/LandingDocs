@@ -1,5 +1,7 @@
 # How C-Project Works
 
+> **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+
 This document gives a visual walkthrough of two mechanisms described in [`architecture.md`](architecture.md), [`PoG.md`](PoG.md) and [`os-and-parallel-network.md`](os-and-parallel-network.md): what runs inside a single node, and what happens when another blockchain's traffic — not C-Project's own — travels this network instead of the Internet.
 
 An interactive version of these diagrams (clickable PoG detail, a toggle between "today" and "with C-Project") lives at [`assets/diagrams/how-it-works.html`](../📁%20assets/diagrams/how-it-works.html). GitHub does not run scripts when previewing an HTML file, so open it by downloading the file and loading it in a browser; the diagrams below render natively on GitHub without that step.
