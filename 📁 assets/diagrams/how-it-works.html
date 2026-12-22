@@ -132,10 +132,10 @@ footer a{color:var(--mesh); text-decoration:none; border-bottom:1px solid curren
 
   <section aria-labelledby="h-anatomy">
     <h2 id="h-anatomy">1. Anatomy of a node</h2>
-    <p class="section-note">One solar panel, one Raspberry Pi, but three services running inside a single Linux image. Select "PoG validation" to see how the network decides whether reported energy is real.</p>
+    <p class="section-note">One solar panel, one Raspberry Pi, but three services running inside a single Linux image. Select "PoG checks" to see how the network would judge whether reported energy is plausible.</p>
     <div class="diagram-frame">
       <figure>
-        <svg viewBox="0 0 640 560" role="img" aria-label="Diagram: the renewable generator powers the sensor, which signs the measurement and passes it to the node OS; inside the OS, the energy auditor feeds the PoG chain client while the mesh networking daemon runs in parallel; the output splits into mesh network access on one side and PoG validation on the other, which ends in tokens and a governance vote.">
+        <svg viewBox="0 0 640 560" role="img" aria-label="Diagram: the renewable generator powers the sensor, which signs the measurement and passes it to the node OS; inside the OS, the energy auditor feeds the chain client while the mesh networking daemon runs in parallel; the output splits into mesh network access on one side and PoG checks on the other, which end in a generation record with a small capped extra and no votes.">
           <defs>
             <marker id="arrow-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
               <path d="M0,0 L10,5 L0,10 z" fill="currentColor"/>
@@ -163,7 +163,7 @@ footer a{color:var(--mesh); text-decoration:none; border-bottom:1px solid curren
           <text class="lbl-sm mono" x="151" y="290" text-anchor="middle">CJDNS / BATMAN</text>
 
           <rect class="box" x="245" y="236" width="150" height="80" rx="3"/>
-          <text class="lbl" x="320" y="270" text-anchor="middle">PoG client</text>
+          <text class="lbl" x="320" y="270" text-anchor="middle">Chain client</text>
           <text class="lbl-sm mono" x="320" y="290" text-anchor="middle">own chain</text>
 
           <rect class="box box-energy" x="414" y="236" width="150" height="80" rx="3"/>
@@ -184,8 +184,8 @@ footer a{color:var(--mesh); text-decoration:none; border-bottom:1px solid curren
 
           <g class="pog-trigger" tabindex="0" role="button" aria-expanded="false" aria-controls="pog-detail" id="pog-trigger">
             <rect class="box box-mesh" x="379" y="402" width="220" height="56" rx="3"/>
-            <text class="lbl" x="489" y="427" text-anchor="middle">PoG validation</text>
-            <text class="lbl-sm hint" x="489" y="447" text-anchor="middle">3 layers — select to expand</text>
+            <text class="lbl" x="489" y="427" text-anchor="middle">PoG checks</text>
+            <text class="lbl-sm hint" x="489" y="447" text-anchor="middle">select to expand</text>
           </g>
 
           <line class="flow-line" x1="151" y1="458" x2="151" y2="484" marker-end="url(#arrow-a)"/>
@@ -196,21 +196,21 @@ footer a{color:var(--mesh); text-decoration:none; border-bottom:1px solid curren
           <text class="lbl-sm mono" x="151" y="527" text-anchor="middle">blockchains (via tunnel)</text>
 
           <rect class="box box-energy" x="379" y="484" width="220" height="56" rx="3"/>
-          <text class="lbl" x="489" y="509" text-anchor="middle">Tokens + vote</text>
-          <text class="lbl-sm mono" x="489" y="527" text-anchor="middle">DAO governance</text>
+          <text class="lbl" x="489" y="509" text-anchor="middle">Generation record</text>
+          <text class="lbl-sm mono" x="489" y="527" text-anchor="middle">capped extra, no votes</text>
         </svg>
-        <figcaption>The same Linux image hosts all three node services; PoG validation is the only thing that decides whether reported energy counts toward the reward.</figcaption>
+        <figcaption>The same Linux image hosts all three node services; PoG checks only record whether reported energy is plausible. Nodes would be paid mainly for services the network can verify.</figcaption>
       </figure>
 
       <div class="pog-detail" id="pog-detail" hidden>
         <div class="pog-steps">
           <div class="pog-step"><span class="n">1</span><p><strong>Direct measurement.</strong> The sensor measures the energy generated and cryptographically signs the reading before sending it to the node's auditor.</p></div>
           <div class="pog-step"><span class="n">2</span><p><strong>Contextual estimation.</strong> The auditor cross-references the generator's GPS location and technical specs with weather data (an external oracle) to calculate how much energy it should have produced.</p></div>
-          <div class="pog-step"><span class="n">3</span><p><strong>Reconciliation.</strong> If the measured and estimated values match within a tolerance band, the report is valid and paid out based on the measured value. If they don't match, it's flagged as suspicious and earns no reward.</p></div>
+          <div class="pog-step"><span class="n">3</span><p><strong>Reconciliation.</strong> If the measured and estimated values match within a tolerance band, the report is recorded as plausible. If they don't match, it is marked for review. A plausible record does not prove that the energy is renewable.</p></div>
         </div>
         <div class="bars">
           <div class="bar-case ok">
-            <span class="case-label">Valid case</span>
+            <span class="case-label">Plausible case</span>
             <div class="bar-track">
               <div class="bar-tol" style="left:30%; width:40%;"></div>
               <div class="bar-fill measured" style="left:42%; height:34px;"></div>
@@ -218,7 +218,7 @@ footer a{color:var(--mesh); text-decoration:none; border-bottom:1px solid curren
             </div>
           </div>
           <div class="bar-case bad">
-            <span class="case-label">Suspicious case</span>
+            <span class="case-label">Needs review</span>
             <div class="bar-track">
               <div class="bar-tol" style="left:30%; width:40%;"></div>
               <div class="bar-fill measured" style="left:10%; height:48px;"></div>

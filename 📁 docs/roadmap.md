@@ -20,8 +20,14 @@
 - **System Architecture Design:**
   - Define the structure of the blockchain network, including nodes, consensus mechanisms, and communication protocols.
 
-- **Development of the PoG (Proof of Generation) Protocol:**
-  - Implement and test the consensus mechanism that will incentivize renewable energy generation within the network.
+- **Selection of the Consensus Mechanism:**
+  - Choose and test an established consensus mechanism that does not depend on reported energy.
+
+- **Design of Verifiable Services:**
+  - Define which services the network can verify, how to prove them, and who would pay for them.
+
+- **Research on Proof of Generation (PoG):**
+  - Test on real hardware how well a node's renewable generation can be checked.
 
 - **Development of the Client Node:**
   - Create the software that will allow participants to connect and operate within the blockchain network.
@@ -43,8 +49,8 @@
 ## Phase 4: PoG Evolution & Native Weather Data Services**
 - **Description:** Development and optional integration of weather station modules into C-Project nodes.
 - **Objectives:**
-  - Utilize hyper-local, real-time climate data (measured by the node itself) to dramatically increase the accuracy and security of 
-    PoG validation.
+  - Utilize hyper-local, real-time climate data (measured by the node itself) to improve the 
+    accuracy of the PoG checks.
     - Reduce reliance on external oracles for environmental data.
     - Position the C-Project network as a decentralized provider of granular climate data, generating new utility and value for the 
      ecosystem.

@@ -11,20 +11,21 @@ C-Project is an open-source initiative to create a decentralized network of phys
 2. **A dedicated operating system:** each node runs the C-Project OS, which connects it to the network and makes it a node of C-Project's own blockchain.
 3. **An internal economy:** the blockchain creates the economy that sustains the project, supported by the physical infrastructure.
 
-Together they are intended to form a self-sustaining network for a defined set of protocols, mainly economic and communication ones. The link between the physical and economic parts is Proof of Generation (PoG), which depends on validating the electricity each node generates.
+Together they are intended to form a self-sustaining network for a defined set of protocols, mainly economic and communication ones. The link between the physical and economic parts is the service each node provides: nodes would be paid for storage, computation and guaranteed bandwidth that the network can verify.
 
-* **Verifiable generation (under research):** PoG is designed to combine direct energy measurement with contextual and environmental data (see [Architecture](📁 docs/architecture.html)). Whether this can reliably stop an operator from reporting false generation is an open question.
+* **Generation checks (under research):** [Proof of Generation (PoG)](📁 docs/PoG.html) is the proposed way to recognize nodes that run on their own renewable energy. It is not the consensus mechanism and gives no votes, because our simulations and cost estimates show that generation reports can be faked cheaply.
 
 ## 📊 Current Status
 
-C-Project is in the **design and research stage**. **Nothing has been built yet: there is no hardware and no software.** What exists is documentation. The current technical priority is how to validate electricity generation.
+C-Project is in the **design and research stage**. **Nothing has been built yet: there is no node hardware or node software.** What exists is documentation and simulated experiments. The current priorities are testing the generation checks on real hardware and defining which services the network can verify.
 
 | Component | Status |
 |---|---|
 | Network architecture | Design and research; protocols not yet selected |
-| Blockchain and PoG consensus | Design and research; no code published |
+| Blockchain and consensus | Design and research; consensus not yet selected |
+| Paid services and their proofs | Not designed yet |
 | Node hardware | Guidelines and energy estimates; nothing built |
-| Generation validators | Main research priority; nothing built |
+| Generation validators (PoG) | Simulated, with test software; no hardware built |
 | Node OS | Concept; no code |
 | Token and governance | Proposal; no token has been issued |
 | Integration of components | Not started |
@@ -52,6 +53,7 @@ The LandingDocs repository serves multiple key purposes:
 - [System Architecture](📁 docs/architecture.html)
 - [Node OS & Parallel Network](📁 docs/os-and-parallel-network.html)
 - [How It Works (diagrams)](📁 docs/how-it-works.html)
+- [Proof of Generation](📁 docs/PoG.html)
 - [Installation Guide](📁 docs/installation.html)
 - [Usage Guide](📁 docs/usage.html)
 - [Governance](📁 docs/governance.html)
