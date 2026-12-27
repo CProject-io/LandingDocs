@@ -3,7 +3,7 @@
 > **Status: design proposal.** This document describes intended behavior, not implemented software. See the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
 ## 1. Introduction
-C-Project aims to build a network of physically autonomous nodes, powered by their own renewable energy, with its own blockchain and internal economy. The project is designed to achieve a sustainable, decentralized, and energy-efficient network by combining a robust software architecture with a network of physically autonomous nodes.
+C-Project aims to build a network in which every member is a node. Nodes connect directly to each other and are designed to run on their own renewable energy, so that the network is harder to censor or shut down. A blockchain operates over that network to support communication and the exchange of value.
 
 ## 2. Software Architecture
 ### 2.1. Blockchain Framework
@@ -12,9 +12,11 @@ The C-Project blockchain will be built as a fork of Substrate, a modular and ext
 
 Block security will rely on an **established consensus mechanism**, which has not been selected yet. Generated energy gives no right to validate blocks. A pilot could start with a small set of known validators, which Substrate supports, and open up later.
 
-#### 2.1.2. Verifiable Services
+#### 2.1.2. Operating over the Mesh
 
-Nodes would be paid mainly for services the network can check, such as storage, computation and guaranteed bandwidth. Each service needs its own proof. These proofs have not been designed yet.
+The blockchain has to work over the project's own network, where links can be slow and nodes can be disconnected for a while. Long-range radio such as LoRa can carry short messages, but we do not expect it to synchronize a full blockchain. Which links the chain needs, and what happens when part of the network is isolated, are open questions.
+
+Paid services, such as storage or computation, are a possible addition. Each would need its own proof, and none has been designed.
 
 #### 2.1.3. Generation Records (PoG)
 
@@ -26,14 +28,14 @@ Nodes would be paid mainly for services the network can check, such as storage, 
 4.  **Reconciliation:** if the difference between both values is within a tolerance threshold (`PoG_Tolerance`), the report is recorded as **Plausible**. Otherwise it is recorded as **Needs review**.
 5.  **Transparency:** the inputs and the result are recorded so that others can audit them.
 
-A plausible record could give a small extra, with a cap per node that starts at zero. It gives no votes.
+A plausible record gives no votes and, for now, no reward.
 
 > **Known limit.** A node operator physically controls the sensor and what is connected to it. These checks reduce implausible reports, but do not prove that the energy is renewable. See [why the design changed](PoG.md#why-the-design-changed).
 
 - **Key Runtime Modules (Pallets)**
-  - `pallet-services`: Records the services each node provides and the result of their proofs.
   - `pallet-energy-oracle`: Records energy reports and the result of the PoG checks.
-  - `pallet-tokenomics`: Controls reward distribution, token issuance, and burning mechanisms.
+  - `pallet-tokenomics`: Would support the exchange of value between members. Its rules have not been defined.
+  - `pallet-services` (possible): Would record paid services and the result of their proofs.
   - `pallet-governance`: Supports the decentralized governance of the network through a DAO model.
 
 ### 2.2. Data Flow and Interactions
@@ -91,6 +93,6 @@ C-Project nodes will be physically autonomous units that generate renewable ener
 - Governance is integrated into the blockchain using the `pallet-governance` module, enabling transparent and democratic decision-making.
 
 ## 5. Conclusion
-C-Project's architecture combines advanced blockchain technology with physical infrastructure to create a decentralized and sustainable energy network. By paying energy-autonomous nodes for services the network can verify, the project aims to sustain that infrastructure while promoting renewable energy.
+C-Project's architecture combines advanced blockchain technology with physical infrastructure to create a network that its members build, power and run themselves. The aim is communication and exchange of value that are harder to censor or shut down.
 
 

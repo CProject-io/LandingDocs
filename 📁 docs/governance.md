@@ -4,12 +4,14 @@
 
 ## 1. Introduction
 
-C-Project aims to create a self-sustaining network of physical nodes with its own blockchain and internal economy. This document outlines the proposed governance model: how rewards would be distributed among node types, and what still has to be decided about voting rights.
+C-Project aims to create a self-sustaining network in which every member is a node, with a blockchain that operates over it. This document outlines the proposed governance model and what still has to be decided about voting rights and the internal economy.
+
+> The token rules below are ideas under discussion. How the network would cover its costs has not been decided.
 
 ## 2. Governance Objectives
 
 - **Operational Sustainability:** Ensure that tokens generated are reinvested into the maintenance and enhancement of the network infrastructure, including the upkeep of physical nodes (solar panels, wind generators, battery banks, etc.) and developer compensation.
-- **Active Participation:** Recognize users whose nodes provide verifiable services, and give the community a voice in key network decisions.
+- **Active Participation:** Recognize members who keep the network running, and give the community a voice in key network decisions.
 - **Transparency and Fairness:** Establish voting and token distribution mechanisms that prevent power concentration and ensure that each contribution is proportionally recognized.
 
 ## 3. Node Classification and Token Distribution
@@ -23,8 +25,8 @@ C-Project aims to create a self-sustaining network of physical nodes with its ow
 
 ### 3.2. User-Contributed Nodes
 
-- **Definition:** These nodes are operated by individual users who choose to provide services to the network, ideally on their own renewable energy.
-- **Rewards:** Nodes would be rewarded mainly for services the network can verify, such as storage, computation and guaranteed bandwidth. Plausible renewable generation could add a small extra, with a cap per node that starts at zero (see [Proof of Generation](PoG.md)).
+- **Definition:** These nodes are operated by individual members, who form the network. They are designed to run on their own renewable energy.
+- **Rewards (open question):** Whether nodes are rewarded, and for what, has not been decided. Reported generation earns nothing for now, because it can be faked (see [Proof of Generation](PoG.md)). Paid services that the network can verify are one possibility.
 - **Voting rights:** Generated energy gives no votes. How votes are assigned is still open (see section 4.1).
 
 ## 4. Governance Structure
@@ -46,15 +48,15 @@ C-Project aims to create a self-sustaining network of physical nodes with its ow
 
 ## 5. Impact and Benefits of the Governance Model
 
-- **Clear and Equitable Incentives:** By separating the token generation for internal nodes (managed by the foundation) from user-contributed nodes, the model aims to maintain the network while also rewarding the services that nodes provide.
+- **Clear and Equitable Incentives:** By separating the token generation for internal nodes (managed by the foundation) from user-contributed nodes, the model aims to maintain the network while also recognizing what members contribute.
 - **Promotion of Innovation:** Active community participation in decision-making fosters continuous improvements in the protocol and infrastructure.
 - **Long-Term Sustainability:** Reinvesting tokens from network-owned nodes in system maintenance guarantees operational resilience and adaptability to technological and environmental changes.
 - **Enhanced Transparency and Trust:** A robust DAO structure combined with comprehensive auditing mechanisms builds confidence in the governance process and ensures that all decisions are data-driven and equitable.
 
 ## 6. Conclusion
 
-The proposed governance model for C-Project balances operational sustainability with democratic community participation. By differentiating between network-owned nodes and user-contributed nodes, and by rewarding services the network can verify, the model aims for a transparent, inclusive, and resilient network. The voting model and the reward split are still to be decided.
+The proposed governance model for C-Project balances operational sustainability with democratic community participation. By differentiating between network-owned nodes and user-contributed nodes, and by keeping votes independent of reported energy, the model aims for a transparent, inclusive, and resilient network. The voting model and any rewards are still to be decided.
 
 ---
 
-Thank you for being a part of C-Project. Your participation is essential in driving sustainable innovation and shaping the future of our decentralized energy ecosystem.
+Thank you for being a part of C-Project. Your participation is essential in driving sustainable innovation and shaping the future of the network.
