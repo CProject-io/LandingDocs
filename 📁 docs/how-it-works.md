@@ -22,15 +22,15 @@ flowchart TD
         AUDIT -->|E_estimated| CHAIN
     end
 
-    CHAIN --> SERVICES["Verifiable services<br/>storage, compute, guaranteed bandwidth"]
-    SERVICES --> REWARD["Main reward"]
+    CHAIN --> VALUE["Exchange of value<br/>between members"]
+    CHAIN -->|operates over| MESH
     CHAIN --> POG["PoG checks<br/>is the generation plausible?"]
     MESH --> MESHOUT["Parallel mesh network<br/>other C-Project nodes"]
-    POG --> EXTRA["Generation record<br/>small capped extra, no votes"]
+    POG --> EXTRA["Generation record<br/>no votes, no reward for now"]
     MESHOUT --> INTEROP["Interoperates with other<br/>blockchains via tunnel"]
 ```
 
-Nodes would be paid mainly for services the network can verify. [Proof of Generation](PoG.md) only records whether the reported energy is plausible. Its basic checks work in three steps:
+The node is designed to keep relaying messages on its own energy, and the blockchain operates over the mesh. [Proof of Generation](PoG.md) only records whether the reported energy is plausible. Its basic checks work in three steps:
 
 1. **Direct measurement** — the sensor measures the energy generated and cryptographically signs the reading.
 2. **Contextual estimation** — the auditor combines the generator's GPS location and technical specs with weather data from an oracle to calculate how much energy it *should* have produced.
@@ -60,11 +60,11 @@ flowchart LR
     IF2 --> B["Bitcoin node B"]
 ```
 
-## 3. What is free and what costs tokens
+## 3. What is free and what could be paid
 
-The network doesn't charge for existing; it charges for consuming another node's finite resources.
+The network doesn't charge for existing. Consuming another node's finite resources could have a price; whether and how is still an open question.
 
-| Always free | Paid in tokens |
+| Always free | Could be paid |
 |---|---|
 | Routing a message or a P2P connection through the mesh | Dedicated storage for a third party's data |
 | Layer-0 access for any external blockchain | Sustained compute on a specific node |

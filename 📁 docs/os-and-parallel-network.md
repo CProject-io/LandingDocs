@@ -11,7 +11,7 @@ This document fills a gap between C-Project's stated vision and its existing tec
 1. **The C-Project Node OS** — a purpose-built Linux distribution, not a generic Raspberry Pi OS with software installed on top, that turns a piece of hardware into a C-Project node the moment it boots.
 2. **The Parallel Network** — what "Layer 0" and "free access" actually mean in practice, and how a node belonging to *any* existing blockchain can route its peer-to-peer traffic through C-Project instead of through the public Internet.
 
-Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [project landing page](https://cproject-io.github.io/landingpage/project.html): a node should be a single self-contained unit that is designed to run on its own electricity and is paid for the services it provides.
+Both pieces exist to serve the same goal stated in [`PoG.md`](PoG.md) and the [project landing page](https://cproject-io.github.io/landingpage/project.html): every member is a node, and each node should be a single self-contained unit that is designed to run on its own electricity, so that the network is harder to censor or shut down.
 
 ## 2. The C-Project Node OS
 
@@ -66,12 +66,12 @@ Concretely, for someone running a node of an unrelated blockchain (say, Bitcoin)
 
 This makes C-Project's relationship to other blockchains an **overlay for their existing P2P traffic**, not a new chain they need to integrate with at the protocol level. The "substrate" framing on the landing page and in `network/README.md` refers to this transport role — it is unrelated to the Substrate/Polkadot SDK blockchain framework that C-Project's *own* chain is built on (`architecture.md` §2.1); the two uses of the word should be kept clearly distinct in future docs to avoid confusing readers.
 
-### 3.4. What is actually free, and what costs tokens
+### 3.4. What is actually free, and what could be paid
 
-"Free access" (landing page hero section) and "stable fees linked to real capacity" (landing page, Business Verticals) are not contradictory, but the line between them has never been drawn in writing until now:
+Free access is the core of the project. Paid services are only a possibility, and this is where the line between them would be:
 
 - **Free, always:** basic transport — a message or a peer-to-peer connection being relayed across the mesh. This doesn't meaningfully consume a relaying node's scarce resources beyond the energy it was already generating to exist on the network, so there's no reason to meter it. This is the actual "Layer 0, free and universal access" promise.
-- **Metered, in C-Project's token:** anything that consumes a specific node's finite resources on another user's behalf — dedicated storage, sustained compute, or a guaranteed-bandwidth/SLA relay. These map to the "Decentralized Services" vertical already on the landing page and should stay priced, because unlike basic routing they have a real marginal cost to the node providing them.
+- **Possibly paid:** anything that consumes a specific node's finite resources on another user's behalf — dedicated storage, sustained compute, or a guaranteed-bandwidth/SLA relay. Unlike basic routing, they have a real marginal cost to the node providing them. Whether to offer them, and how to charge, has not been decided.
 
 ### 4. Open questions this document intentionally leaves open
 

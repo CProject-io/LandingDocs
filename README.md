@@ -5,33 +5,38 @@
 Welcome to the official repository of C-Project. This repository is the cornerstone of C-Project's documentation and governance, housing all the necessary information, guidelines, and resources for contributors, developers, and community members.
 
 ## 🧬 What is C-Project?
-C-Project is an open-source initiative to create a decentralized network of physical nodes that sustains itself. The idea has three connected parts:
+C-Project is an open-source initiative to build a network in which **every member is a node**. Nodes connect directly to each other, in an ad hoc style, instead of depending on an internet provider. The idea has three connected parts:
 
-1. **Physical nodes:** open hardware that anyone can build, powered by its own renewable generation.
-2. **A dedicated operating system:** each node runs the C-Project OS, which connects it to the network and makes it a node of C-Project's own blockchain.
-3. **An internal economy:** the blockchain creates the economy that sustains the project, supported by the physical infrastructure.
+1. **A network made by its members:** open hardware that anyone can build. Each node relays messages for the others, and the network finds another path when one goes down.
+2. **Self-sustaining nodes:** each node is designed to run on its own renewable energy. A network that needs neither a central provider nor the power grid is harder to censor or shut down.
+3. **A blockchain that operates over the network:** it is intended to support the protocols for communication and for exchanging value between members.
 
-Together they are intended to form a self-sustaining network for a defined set of protocols, mainly economic and communication ones. The link between the physical and economic parts is the service each node provides: nodes would be paid for storage, computation and guaranteed bandwidth that the network can verify.
+Each node would run a dedicated operating system, the C-Project OS, that brings these parts together.
 
-* **Generation checks (under research):** [Proof of Generation (PoG)](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md) is the proposed way to recognize nodes that run on their own renewable energy. It is not the consensus mechanism and gives no votes, because our simulations and cost estimates show that generation reports can be faked cheaply.
+* **Checking that nodes are self-sustaining (under research):** we are exploring ways to check that a node runs on its own renewable energy, under the name [Proof of Generation (PoG)](https://github.com/CProject-io/LandingDocs/blob/main/%F0%9F%93%81%20docs/PoG.md). So far, our simulations and cost estimates show that energy reports can be faked cheaply. For that reason PoG gives no votes and is not the consensus mechanism.
+
+### What we have not solved
+
+- **Censorship resistance is a goal, not a proven property.** Radio links can be jammed or located, and long distances may still need internet gateways.
+- **We cannot yet prove that a node's energy is renewable.**
+- **We have not defined how the network would cover its costs.** Paid services, such as storage or remote monitoring, are one possibility, not the purpose of the project.
 
 ## 📊 Current Status
 
-C-Project is in the **design and research stage**. **Nothing has been built yet: there is no node hardware or node software.** What exists is documentation and simulated experiments. The current priorities are testing the generation checks on real hardware and defining which services the network can verify.
+C-Project is in the **design and research stage**. **Nothing has been built yet: there is no node hardware or node software.** What exists is documentation, simulated experiments and a [network test with four virtual nodes](https://github.com/CProject-io/nodo/blob/main/experiments/red-minima/README.en.md) on one computer. The current priorities are repeating that test with real radios and testing the generation checks on real hardware.
 
 | Component | Status |
 |---|---|
-| Network architecture | Design and research; protocols not yet selected |
+| Network | Tested with four virtual nodes; no radios yet; protocols not yet selected |
 | Blockchain and consensus | Design and research; consensus not yet selected |
-| Paid services and their proofs | Not designed yet |
 | Node hardware | Guidelines and energy estimates; nothing built |
 | Generation validators (PoG) | Simulated, with test software; no hardware built |
 | Node OS | Concept; no code |
-| Token and governance | Proposal; no token has been issued |
+| Internal economy, token and governance | Open question; no token has been issued |
 | Integration of components | Not started |
 
 ## 🌍 Our Philosophy
-C-Project is driven by a vision of environmental sustainability, technological innovation, and community empowerment. We believe in the power of open-source collaboration to solve global challenges. Our approach emphasizes transparency, inclusivity, and a meritocratic governance model where every contribution counts.
+C-Project is driven by the belief that people should be able to communicate and exchange value over a network they build and power themselves. We believe in the power of open-source collaboration to solve global challenges. Our approach emphasizes transparency, inclusivity, and a meritocratic governance model where every contribution counts.
 
 ## 🎯 Objective of the LandingDocs Repository
 The LandingDocs repository serves multiple key purposes:

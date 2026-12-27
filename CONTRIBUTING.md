@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-C-Project is an open-source research and development initiative exploring a self-sustaining digital infrastructure based on renewable energy, a peer-to-peer network and an internal economy based on services the network can verify. It is in the design and research stage: see the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
+C-Project is an open-source research and development initiative exploring a network in which every member is a node. Nodes are designed to connect directly to each other and to run on their own renewable energy, so that the network is harder to censor. A blockchain is intended to operate over it. It is in the design and research stage: see the [current status](https://github.com/CProject-io/LandingDocs#-current-status).
 
 This document outlines the ways developers, engineers, scientists, economists, and enthusiasts can collaborate. To get started, introduce yourself in [GitHub Discussions](https://github.com/orgs/CProject-io/discussions) and tell us which area interests you.
 
@@ -12,7 +12,7 @@ This document outlines the ways developers, engineers, scientists, economists, a
 
 ### 2.1. Software Development
 
-- **Code Contributions:** Help build the first Substrate-based node client and the custom modules (pallets) for service verification, energy records (PoG), reward distribution, and governance.
+- **Code Contributions:** Help build the first Substrate-based node client and the custom modules (pallets) for exchanging value, energy records (PoG) and governance.
 - **dApp Development:** Explore which decentralized applications (dApps) the future blockchain should support.
 - **Tooling and Integration:** Develop APIs, SDKs, and middleware to facilitate integration with the C-Project ecosystem.
 
@@ -29,7 +29,7 @@ This document outlines the ways developers, engineers, scientists, economists, a
 
 ### 2.4. Economics and Governance
 
-- **Internal Economy Modeling:** Assist in designing and refining C-Project's economic model to ensure long-term sustainability.
+- **Internal Economy Modeling:** Help find out how the network could cover its own costs. This is still an open question.
 - **Incentive Mechanisms:** Develop strategies to incentivize contributions to the network, balancing token distribution with active participation in governance.
 - **Decentralized Governance:** Contribute to building a transparent governance model based on a Decentralized Autonomous Organization (DAO), where the community controls key decisions.
 
@@ -52,7 +52,7 @@ C-Project is **not accepting donations at this time**. Treat any wallet address 
 
 Whether through technical contributions, research, economic analysis or review, each contribution helps establish what C-Project can become and whether its central ideas work in practice.
 
-**Join our mission to create a decentralized, eco-friendly, and economically self-sufficient blockchain ecosystem. Your collaboration makes a difference.**
+**Join us in exploring a network that its members build, power and run themselves. Your collaboration makes a difference.**
 
 ---
 

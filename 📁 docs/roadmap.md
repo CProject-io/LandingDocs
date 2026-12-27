@@ -3,7 +3,7 @@
 ## Phase 1: Foundations and Planning
 
 - **Definition of Vision and Mission:**
-  - Clearly establish the objectives of C-Project, focusing on creating a self-sustaining blockchain infrastructure that serves as a platform for IT solutions.
+  - Clearly establish the objectives of C-Project, focusing on a network in which every member is a self-sustaining node and over which a blockchain can operate.
 
 - **Formation of the Initial Team:**
   - Recruit developers, engineers, scientists, and economists committed to the project's vision.
@@ -17,17 +17,21 @@
 
 ## Phase 2: Development of Basic Infrastructure
 
+- **Mesh Network Tests:**
+  - Done: four [virtual nodes](https://github.com/CProject-io/nodo/blob/main/experiments/red-minima/README.en.md) exchange encrypted messages and find another path when one goes down.
+  - Next: repeat the test with real radios, and then with nodes that run on their own solar energy.
+
 - **System Architecture Design:**
   - Define the structure of the blockchain network, including nodes, consensus mechanisms, and communication protocols.
 
 - **Selection of the Consensus Mechanism:**
   - Choose and test an established consensus mechanism that does not depend on reported energy.
 
-- **Design of Verifiable Services:**
-  - Define which services the network can verify, how to prove them, and who would pay for them.
+- **Research on Self-Sustaining Nodes (PoG):**
+  - Explore ways to check that a node runs on its own renewable energy, and test them on real hardware.
 
-- **Research on Proof of Generation (PoG):**
-  - Test on real hardware how well a node's renewable generation can be checked.
+- **Research on the Internal Economy:**
+  - Find out how the network could cover its costs. Paid services are one possibility.
 
 - **Development of the Client Node:**
   - Create the software that will allow participants to connect and operate within the blockchain network.
@@ -72,11 +76,11 @@
   - Put the official version of the network into operation for all users.
 
 - **Implementation of the Token Economy:**
-  - Establish an internal economic system that rewards participants and ensures the project's sustainability.
+  - If the research supports it, establish an internal economy that helps sustain the network.
 
 - **Continuous Monitoring and Optimization:**
   - Monitor the network's performance and make improvements as necessary to adapt to the changing needs of the community.
 
 ---
 
-This roadmap provides a structured guide for the initial stages of C-Project, ensuring an orderly and coherent development towards the creation of a self-sustaining blockchain infrastructure. It is important to note that the proposed dates and activities may be adjusted based on the needs and circumstances that arise during the project's development.
+This roadmap provides a structured guide for the initial stages of C-Project, ensuring an orderly and coherent development towards the creation of a self-sustaining network. It is important to note that the proposed dates and activities may be adjusted based on the needs and circumstances that arise during the project's development.
