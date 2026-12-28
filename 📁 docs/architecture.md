@@ -36,7 +36,7 @@ A plausible record gives no votes and, for now, no reward.
   - `pallet-energy-oracle`: Records energy reports and the result of the PoG checks.
   - `pallet-tokenomics`: Would support the exchange of value between members. Its rules have not been defined.
   - `pallet-services` (possible): Would record paid services and the result of their proofs.
-  - `pallet-governance`: Supports the decentralized governance of the network through a DAO model.
+  - `pallet-governance`: Would support shared decisions, if they are recorded on the blockchain. Its model has not been defined.
 
 ### 2.2. Data Flow and Interactions
 - **On-Chain Logic**
@@ -89,7 +89,7 @@ C-Project nodes will be physically autonomous units that generate renewable ener
 - Hardware security modules (HSM) for private key storage in physical nodes.
 
 ### 4.2. Governance Model
-- The network is intended to use a DAO structure. How votes are assigned is still open; generated energy gives no votes (see [Governance](governance.md)).
+- How decisions would be shared, for example through a DAO, is still open. How votes are assigned is open too; generated energy gives no votes (see [Governance](governance.md)).
 - Governance is integrated into the blockchain using the `pallet-governance` module, enabling transparent and democratic decision-making.
 
 ## 5. Conclusion
