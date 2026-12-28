@@ -30,8 +30,8 @@ This document outlines the ways developers, engineers, scientists, economists, a
 ### 2.4. Economics and Governance
 
 - **Internal Economy Modeling:** Help find out how the network could cover its own costs. This is still an open question.
-- **Incentive Mechanisms:** Develop strategies to incentivize contributions to the network, balancing token distribution with active participation in governance.
-- **Decentralized Governance:** Contribute to building a transparent governance model based on a Decentralized Autonomous Organization (DAO), where the community controls key decisions.
+- **Incentive Mechanisms:** Study whether contributions to the network should be rewarded, and how to do it without making cheating profitable.
+- **Decentralized Governance:** Help design how the community could share decisions as it grows, and how to vote without one person using several identities.
 
 ### 2.5. Community and Outreach
 

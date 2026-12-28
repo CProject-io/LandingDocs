@@ -1,4 +1,6 @@
-# Code Review Process (📁 policies/code-review.md)
+# Code Review Process
 
-- All PRs must undergo a code review by at least 2 maintainers.
-- CI/CD checks must pass before merging into `main`.
+- Every change is proposed through a pull request to `main`.
+- For now, the project's current maintainer reviews and approves each change. When the project has more maintainers, two of them will review each change.
+- If a repository has automated checks, they must pass before the change is merged.
+- Say what was measured, what was simulated and what was estimated.
